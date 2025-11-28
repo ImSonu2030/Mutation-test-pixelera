@@ -1,0 +1,23 @@
+{
+  "$schema": "../server/node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "_comment": "Stryker config for Client (Frontend)",
+  "packageManager": "npm",
+  "reporters": [
+    "html",
+    "clear-text",
+    "progress"
+  ],
+  "testRunner": "vitest",
+  "vitest": {
+    "configFile": "vite.config.js",
+    "related": false
+  },
+  "coverageAnalysis": "perTest",
+  "mutate": [
+    "src/components/Footer.jsx",
+    "src/components/Header.jsx",
+    "src/components/Navbar.jsx",
+    "src/components/Steps.jsx",
+    "src/components/Testimonials.jsx"
+  ]
+}
